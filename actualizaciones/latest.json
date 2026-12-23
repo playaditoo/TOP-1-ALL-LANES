@@ -1,6 +1,6 @@
 {
- "version": "2.13.0",
- "archivo": "app-2.13.0.lcpak",
+ "version": "2.13.1",
+ "archivo": "app-2.13.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Nueva pestaña Práctica: esquivar, skillshots y farmeo."
+ "notas": "Se quitó la pestaña Práctica."
 }
