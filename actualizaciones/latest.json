@@ -1,6 +1,6 @@
 {
- "version": "2.22.0",
- "archivo": "app-2.22.0.lcpak",
+ "version": "2.23.0",
+ "archivo": "app-2.23.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Pantalla de carga con elo, winrate, campeón, partidas del día y rachas de cada jugador; LP ganados en el día."
+ "notas": "Momentos clave y clips de tus partidas con las repeticiones oficiales de Riot."
 }
