@@ -1,6 +1,6 @@
 {
- "version": "2.20.0",
- "archivo": "app-2.20.0.lcpak",
+ "version": "2.20.1",
+ "archivo": "app-2.20.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Rediseño: inicio con tu resumen, ajustes en el engranaje, splash del campeón, runas como en el cliente, historial con gráfico."
+ "notas": "Estela del cursor mucho más fluida."
 }
