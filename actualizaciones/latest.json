@@ -1,6 +1,6 @@
 {
- "version": "2.10.0",
- "archivo": "app-2.10.0.lcpak",
+ "version": "2.11.0",
+ "archivo": "app-2.11.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Historial nuevo: se guarda en la PC y se puede ver con el cliente cerrado."
+ "notas": "Buscador de jugadores con datos de OP.GG."
 }
