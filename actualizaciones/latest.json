@@ -1,6 +1,6 @@
 {
- "version": "2.18.2",
- "archivo": "app-2.18.2.lcpak",
+ "version": "2.19.0",
+ "archivo": "app-2.19.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Arreglo: la sección Actualizaciones ya no desaparece al buscar."
+ "notas": "Arreglo de fondo del actualizador: abrir la app dos veces ya no descarta la actualización."
 }
