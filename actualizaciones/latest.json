@@ -1,6 +1,6 @@
 {
- "version": "2.16.0",
- "archivo": "app-2.16.0.lcpak",
+ "version": "2.17.0",
+ "archivo": "app-2.17.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Animaciones nivel 2: fondo líquido, estela, chispas, intro y más."
+ "notas": "Cursor nuevo: trabuco pirata en pixel art."
 }
