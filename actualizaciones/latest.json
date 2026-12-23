@@ -1,6 +1,6 @@
 {
- "version": "2.15.0",
- "archivo": "app-2.15.0.lcpak",
+ "version": "2.16.0",
+ "archivo": "app-2.16.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Muchas más animaciones."
+ "notas": "Animaciones nivel 2: fondo líquido, estela, chispas, intro y más."
 }
