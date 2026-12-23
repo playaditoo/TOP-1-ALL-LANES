@@ -1,6 +1,6 @@
 {
- "version": "2.19.0",
- "archivo": "app-2.19.0.lcpak",
+ "version": "2.20.0",
+ "archivo": "app-2.20.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Arreglo de fondo del actualizador: abrir la app dos veces ya no descarta la actualización."
+ "notas": "Rediseño: inicio con tu resumen, ajustes en el engranaje, splash del campeón, runas como en el cliente, historial con gráfico."
 }
