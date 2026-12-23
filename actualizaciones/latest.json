@@ -1,6 +1,6 @@
 {
- "version": "2.13.1",
- "archivo": "app-2.13.1.lcpak",
+ "version": "2.14.0",
+ "archivo": "app-2.14.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Se quitó la pestaña Práctica."
+ "notas": "Animaciones en toda la app."
 }
