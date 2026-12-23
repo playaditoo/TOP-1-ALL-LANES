@@ -1,6 +1,6 @@
 {
- "version": "2.24.1",
- "archivo": "app-2.24.1.lcpak",
+ "version": "2.24.2",
+ "archivo": "app-2.24.2.lcpak",
  "motorMin": "45.0.0",
- "notas": "Arreglo: las animaciones ya no se apagan solas cuando Windows tiene los efectos de animación desactivados."
+ "notas": "Se quitó la ventana emergente sobre el juego."
 }
