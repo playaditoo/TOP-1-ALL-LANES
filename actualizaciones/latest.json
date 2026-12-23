@@ -1,6 +1,6 @@
 {
- "version": "2.20.1",
- "archivo": "app-2.20.1.lcpak",
+ "version": "2.20.2",
+ "archivo": "app-2.20.2.lcpak",
  "motorMin": "45.0.0",
- "notas": "Estela del cursor mucho más fluida."
+ "notas": "Estela del cursor: curva exacta, sin uniones, reacciona a la velocidad y suelta brillos."
 }
