@@ -1,6 +1,6 @@
 {
- "version": "2.25.0",
- "archivo": "app-2.25.0.lcpak",
+ "version": "2.25.1",
+ "archivo": "app-2.25.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Análisis post partida: veredicto, oro minuto a minuto, tu línea, tus muertes, momento clave, comparación con tus promedios y conclusiones."
+ "notas": "Se quitó la sección Progreso."
 }
