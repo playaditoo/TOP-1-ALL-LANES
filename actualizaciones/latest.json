@@ -1,6 +1,6 @@
 {
- "version": "2.11.0",
- "archivo": "app-2.11.0.lcpak",
+ "version": "2.11.1",
+ "archivo": "app-2.11.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Buscador de jugadores con datos de OP.GG."
+ "notas": "Nombre en pixel art."
 }
