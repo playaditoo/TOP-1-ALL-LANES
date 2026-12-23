@@ -1,6 +1,6 @@
 {
- "version": "2.8.4",
- "archivo": "app-2.8.4.lcpak",
+ "version": "2.9.0",
+ "archivo": "app-2.9.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Logo y nombre más grandes."
+ "notas": "Diseño horizontal: ventana más ancha y contenido en columnas."
 }
