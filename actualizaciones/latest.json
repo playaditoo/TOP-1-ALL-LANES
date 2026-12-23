@@ -1,6 +1,6 @@
 {
- "version": "2.21.0",
- "archivo": "app-2.21.0.lcpak",
+ "version": "2.22.0",
+ "archivo": "app-2.22.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Modo un monitor (mini ventana sobre el juego), pantalla de carga, temas de color y transiciones entre pestañas."
+ "notas": "Pantalla de carga con elo, winrate, campeón, partidas del día y rachas de cada jugador; LP ganados en el día."
 }
