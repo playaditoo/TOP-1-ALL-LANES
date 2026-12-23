@@ -1,6 +1,6 @@
 {
- "version": "2.11.1",
- "archivo": "app-2.11.1.lcpak",
+ "version": "2.12.0",
+ "archivo": "app-2.12.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Nombre en pixel art."
+ "notas": "Se quitó la pestaña Coach IA; sus ajustes están en Partida → Automático."
 }
