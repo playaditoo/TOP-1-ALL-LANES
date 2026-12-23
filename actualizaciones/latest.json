@@ -1,6 +1,6 @@
 {
- "version": "2.20.2",
- "archivo": "app-2.20.2.lcpak",
+ "version": "2.21.0",
+ "archivo": "app-2.21.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Estela del cursor: curva exacta, sin uniones, reacciona a la velocidad y suelta brillos."
+ "notas": "Modo un monitor (mini ventana sobre el juego), pantalla de carga, temas de color y transiciones entre pestañas."
 }
