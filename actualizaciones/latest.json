@@ -1,6 +1,6 @@
 {
- "version": "2.8.2",
- "archivo": "app-2.8.2.lcpak",
+ "version": "2.8.3",
+ "archivo": "app-2.8.3.lcpak",
  "motorMin": "45.0.0",
- "notas": "Ahora la app se llama Naranja."
+ "notas": "Textos formales y Objetivos dentro de Partida."
 }
