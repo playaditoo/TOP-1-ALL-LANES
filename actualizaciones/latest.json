@@ -1,6 +1,6 @@
 {
- "version": "2.9.0",
- "archivo": "app-2.9.0.lcpak",
+ "version": "2.10.0",
+ "archivo": "app-2.10.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Diseño horizontal: ventana más ancha y contenido en columnas."
+ "notas": "Historial nuevo: se guarda en la PC y se puede ver con el cliente cerrado."
 }
