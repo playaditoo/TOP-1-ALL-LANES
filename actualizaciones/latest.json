@@ -1,6 +1,6 @@
 {
- "version": "2.24.2",
- "archivo": "app-2.24.2.lcpak",
+ "version": "2.24.3",
+ "archivo": "app-2.24.3.lcpak",
  "motorMin": "45.0.0",
- "notas": "Se quitó la ventana emergente sobre el juego."
+ "notas": "Se quitaron los clips."
 }
