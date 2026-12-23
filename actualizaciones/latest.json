@@ -1,6 +1,6 @@
 {
- "version": "2.25.2",
- "archivo": "app-2.25.2.lcpak",
+ "version": "2.25.3",
+ "archivo": "app-2.25.3.lcpak",
  "motorMin": "45.0.0",
- "notas": "Arreglo: la pestaña Partida fallaba en la selección de campeones y en partida."
+ "notas": "Arreglo: la última partida aparece enseguida después de jugar."
 }
