@@ -1,6 +1,6 @@
 {
- "version": "2.25.1",
- "archivo": "app-2.25.1.lcpak",
+ "version": "2.25.2",
+ "archivo": "app-2.25.2.lcpak",
  "motorMin": "45.0.0",
- "notas": "Se quitó la sección Progreso."
+ "notas": "Arreglo: la pestaña Partida fallaba en la selección de campeones y en partida."
 }
