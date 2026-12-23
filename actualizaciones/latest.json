@@ -1,6 +1,6 @@
 {
- "version": "2.18.0",
- "archivo": "app-2.18.0.lcpak",
+ "version": "2.18.1",
+ "archivo": "app-2.18.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Actualizador más robusto y botón Reparar."
+ "notas": "Cursor normal."
 }
