@@ -1,6 +1,6 @@
 {
- "version": "2.18.1",
- "archivo": "app-2.18.1.lcpak",
+ "version": "2.18.2",
+ "archivo": "app-2.18.2.lcpak",
  "motorMin": "45.0.0",
- "notas": "Cursor normal."
+ "notas": "Arreglo: la sección Actualizaciones ya no desaparece al buscar."
 }
