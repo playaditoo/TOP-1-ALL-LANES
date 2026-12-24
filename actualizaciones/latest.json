@@ -1,6 +1,6 @@
 {
- "version": "2.28.1",
- "archivo": "app-2.28.1.lcpak",
+ "version": "2.28.2",
+ "archivo": "app-2.28.2.lcpak",
  "motorMin": "45.0.0",
- "notas": "Las botas aparecen en Qué comprar."
+ "notas": "Botas elegidas según la pasiva de cada una frente a la partida."
 }
