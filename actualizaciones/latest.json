@@ -1,6 +1,6 @@
 {
- "version": "2.27.1",
- "archivo": "app-2.27.1.lcpak",
+ "version": "2.28.0",
+ "archivo": "app-2.28.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Sin agente pago: ruta de build gratis en el lector; las funciones con IA se ocultan si no hay clave."
+ "notas": "Pantalla de partida más simple: menos tarjetas y lector sin repeticiones."
 }
