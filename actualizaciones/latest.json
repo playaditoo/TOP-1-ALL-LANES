@@ -1,6 +1,6 @@
 {
- "version": "2.25.3",
- "archivo": "app-2.25.3.lcpak",
+ "version": "2.26.0",
+ "archivo": "app-2.26.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Arreglo: la última partida aparece enseguida después de jugar."
+ "notas": "Pantalla de fin de partida automática con el arte de tu skin, estados de cola y arreglos."
 }
