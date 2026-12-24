@@ -1,6 +1,6 @@
 {
- "version": "2.26.0",
- "archivo": "app-2.26.0.lcpak",
+ "version": "2.27.0",
+ "archivo": "app-2.27.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Pantalla de fin de partida automática con el arte de tu skin, estados de cola y arreglos."
+ "notas": "Lector de partida en vivo: los 10 jugadores, amenaza, daño que importa, defensas enemigas, conclusiones de build y agente de build con IA."
 }
