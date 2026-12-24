@@ -1,6 +1,6 @@
 {
- "version": "2.28.0",
- "archivo": "app-2.28.0.lcpak",
+ "version": "2.28.1",
+ "archivo": "app-2.28.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Pantalla de partida más simple: menos tarjetas y lector sin repeticiones."
+ "notas": "Las botas aparecen en Qué comprar."
 }
