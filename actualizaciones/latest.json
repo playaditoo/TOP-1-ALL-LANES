@@ -1,6 +1,6 @@
 {
- "version": "2.27.0",
- "archivo": "app-2.27.0.lcpak",
+ "version": "2.27.1",
+ "archivo": "app-2.27.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Lector de partida en vivo: los 10 jugadores, amenaza, daño que importa, defensas enemigas, conclusiones de build y agente de build con IA."
+ "notas": "Sin agente pago: ruta de build gratis en el lector; las funciones con IA se ocultan si no hay clave."
 }
