@@ -1,6 +1,6 @@
 {
- "version": "2.31.0",
- "archivo": "app-2.31.0.lcpak",
+ "version": "2.31.1",
+ "archivo": "app-2.31.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Motor de cálculo nuevo: la build depende de tus rivales y de lo que se están armando."
+ "notas": "Se quitó todo lo de internet (ping, conexión y modo partida)."
 }
