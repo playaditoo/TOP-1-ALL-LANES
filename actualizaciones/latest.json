@@ -1,6 +1,6 @@
 {
- "version": "2.29.0",
- "archivo": "app-2.29.0.lcpak",
+ "version": "2.30.0",
+ "archivo": "app-2.30.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Ping real al servidor de la partida."
+ "notas": "Conexión: diagnóstico de red, apps que usan internet, modo partida y prioridad del juego."
 }
