@@ -1,6 +1,6 @@
 {
- "version": "2.36.0",
- "archivo": "app-2.36.0.lcpak",
+ "version": "2.36.1",
+ "archivo": "app-2.36.1.lcpak",
  "motorMin": "45.0.0",
- "notas": "Muertes en el mapa: se marcan con un clic durante la partida y al terminar aparecen en el lugar exacto. De fondo, las zonas donde más se muere en las últimas 20. El fondo cambia de tono según la probabilidad de ganar."
+ "notas": "Se quitaron las muertes del mapa. El mapa de líneas y el fondo siguen igual."
 }
