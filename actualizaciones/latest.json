@@ -1,6 +1,6 @@
 {
- "version": "2.36.1",
- "archivo": "app-2.36.1.lcpak",
+ "version": "2.37.0",
+ "archivo": "app-2.37.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Se quitaron las muertes del mapa. El mapa de líneas y el fondo siguen igual."
+ "notas": "Nueva pestaña Juegos, con ajedrez contra la IA en 10 niveles de dificultad. Funciona sin internet."
 }
