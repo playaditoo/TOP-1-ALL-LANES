@@ -1,6 +1,6 @@
 {
- "version": "2.32.0",
- "archivo": "app-2.32.0.lcpak",
+ "version": "2.33.0",
+ "archivo": "app-2.33.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Qué comprar: la app elige un plan contra los rivales de la partida y lo mantiene. No cambia un ítem empezado. Defensa según quién concentra el daño, y compra exacta para cada vuelta a base."
+ "notas": "Nuevo medidor en la partida: probabilidad de ganar en vivo, según el marcador."
 }
