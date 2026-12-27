@@ -1,6 +1,6 @@
 {
- "version": "2.33.0",
- "archivo": "app-2.33.0.lcpak",
+ "version": "2.34.0",
+ "archivo": "app-2.34.0.lcpak",
  "motorMin": "45.0.0",
- "notas": "Nuevo medidor en la partida: probabilidad de ganar en vivo, según el marcador."
+ "notas": "Mapa de líneas en la partida: cada línea en verde si se va ganando y en rojo si se va perdiendo."
 }
